@@ -32,7 +32,7 @@ A modern, minimalist personal expense tracker built with **Python** and **Stream
 ### Step 1: Download the Project
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/AI-Expense-Tracker.git
+git clone https://github.com/Aditya2073/AI-Expense-Tracker.git
 cd AI-Expense-Tracker
 ```
 
